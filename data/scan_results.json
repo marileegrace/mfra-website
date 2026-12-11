@@ -1,10 +1,10 @@
 {
   "meta": {
-    "scan_date": "2026-12-10",
-    "generated_at": "2026-12-10 09:38 ET",
+    "scan_date": "2026-12-11",
+    "generated_at": "2026-12-11 10:54 ET",
     "total_scanned": 85,
-    "opportunity_count": 18,
-    "near_miss_count": 31,
+    "opportunity_count": 23,
+    "near_miss_count": 21,
     "skipped_count": 2,
     "skipped_tickers": [
       "SKYT",
@@ -13,27 +13,27 @@
   },
   "opportunities": [
     {
-      "ticker": "IONQ",
+      "ticker": "META",
       "sector_etf": "XLK",
-      "sub_sector_etf": "XLK",
-      "quality": "Acceptable",
-      "r_squared": 0.4672,
+      "sub_sector_etf": "IGV",
+      "quality": "Best",
+      "r_squared": 0.5472,
       "betas": {
-        "mkt": 0.768,
-        "sec": 2.542,
-        "sub": 0.0
+        "mkt": 1.284,
+        "sec": -0.339,
+        "sub": -0.189
       },
       "contributions_10d": {
-        "mkt": 2.474,
-        "sec": 2.673,
-        "sub": 0.0,
-        "resid": 34.205
+        "mkt": -2.734,
+        "sec": 0.146,
+        "sub": -0.852,
+        "resid": 9.927
       },
       "criteria": {
         "purple_positive_count": 8,
-        "purple_dominance": 0.3878,
+        "purple_dominance": 0.3379,
         "has_tailwind": true,
-        "cyan_share": 0.0629
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -42,123 +42,73 @@
       "sector_etf": "XLE",
       "sub_sector_etf": "TAN",
       "quality": "Acceptable",
-      "r_squared": 0.6798,
+      "r_squared": 0.6724,
       "betas": {
-        "mkt": 5.248,
-        "sec": 1.941,
-        "sub": 0.507
+        "mkt": 4.978,
+        "sec": 1.894,
+        "sub": 0.534
       },
       "contributions_10d": {
-        "mkt": 3.019,
-        "sec": 2.994,
-        "sub": -0.004,
-        "resid": 19.169
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.4867,
-        "has_tailwind": true,
-        "cyan_share": 0.1199
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "TEM",
-      "sector_etf": "XLV",
-      "sub_sector_etf": "XBI",
-      "quality": "Acceptable",
-      "r_squared": 0.458,
-      "betas": {
-        "mkt": 1.71,
-        "sec": -0.371,
-        "sub": 0.185
-      },
-      "contributions_10d": {
-        "mkt": 1.278,
-        "sec": 0.477,
-        "sub": 0.847,
-        "resid": 10.495
-      },
-      "criteria": {
-        "purple_positive_count": 7,
-        "purple_dominance": 0.3931,
-        "has_tailwind": true,
-        "cyan_share": 0.0976
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "HOOD",
-      "sector_etf": "XLF",
-      "sub_sector_etf": "IPAY",
-      "quality": "Acceptable",
-      "r_squared": 0.6927,
-      "betas": {
-        "mkt": 2.044,
-        "sec": -0.488,
-        "sub": 0.082
-      },
-      "contributions_10d": {
-        "mkt": 1.79,
-        "sec": 0.39,
-        "sub": 0.608,
-        "resid": 10.413
+        "mkt": -10.346,
+        "sec": 5.234,
+        "sub": -1.348,
+        "resid": 27.029
       },
       "criteria": {
         "purple_positive_count": 6,
-        "purple_dominance": 0.4087,
+        "purple_dominance": 0.4004,
         "has_tailwind": true,
-        "cyan_share": 0.1356
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
     {
-      "ticker": "NOVT",
-      "sector_etf": "XLI",
-      "sub_sector_etf": "ROBO",
+      "ticker": "IONQ",
+      "sector_etf": "XLK",
+      "sub_sector_etf": "XLK",
       "quality": "Acceptable",
-      "r_squared": 0.5792,
+      "r_squared": 0.4841,
       "betas": {
-        "mkt": 1.355,
-        "sec": 2.249,
-        "sub": 1.17
-      },
-      "contributions_10d": {
-        "mkt": 0.615,
-        "sec": 8.208,
-        "sub": -0.25,
-        "resid": 10.333
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.4207,
-        "has_tailwind": true,
-        "cyan_share": 0.0321
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "DIS",
-      "sector_etf": "XLY",
-      "sub_sector_etf": "XLY",
-      "quality": "Acceptable",
-      "r_squared": 0.5405,
-      "betas": {
-        "mkt": 0.568,
-        "sec": 0.865,
+        "mkt": 0.909,
+        "sec": 2.493,
         "sub": 0.0
       },
       "contributions_10d": {
-        "mkt": 0.426,
-        "sec": -1.331,
+        "mkt": 0.297,
+        "sec": 0.36,
         "sub": 0.0,
-        "resid": 9.342
+        "resid": 26.922
       },
       "criteria": {
-        "purple_positive_count": 9,
-        "purple_dominance": 0.3807,
+        "purple_positive_count": 7,
+        "purple_dominance": 0.4574,
         "has_tailwind": true,
-        "cyan_share": 0.0436
+        "cyan_share": 0.0108
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "OUST",
+      "sector_etf": "XLI",
+      "sub_sector_etf": "ROBO",
+      "quality": "Acceptable",
+      "r_squared": 0.6913,
+      "betas": {
+        "mkt": 2.704,
+        "sec": 0.002,
+        "sub": 1.585
+      },
+      "contributions_10d": {
+        "mkt": -5.928,
+        "sec": -1.375,
+        "sub": 3.146,
+        "resid": 13.322
+      },
+      "criteria": {
+        "purple_positive_count": 7,
+        "purple_dominance": 0.4549,
+        "has_tailwind": true,
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -167,123 +117,48 @@
       "sector_etf": "XLY",
       "sub_sector_etf": "IBUY",
       "quality": "Acceptable",
-      "r_squared": 0.6464,
+      "r_squared": 0.6604,
       "betas": {
-        "mkt": 1.886,
-        "sec": 0.513,
-        "sub": 1.65
+        "mkt": 1.852,
+        "sec": 0.542,
+        "sub": 1.619
       },
       "contributions_10d": {
-        "mkt": 1.773,
-        "sec": -0.818,
-        "sub": 6.103,
-        "resid": 8.611
+        "mkt": -3.12,
+        "sec": -0.375,
+        "sub": 3.461,
+        "resid": 9.766
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.2662,
+        "purple_positive_count": 7,
+        "purple_dominance": 0.2443,
         "has_tailwind": true,
-        "cyan_share": 0.1075
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
     {
-      "ticker": "SPOT",
+      "ticker": "ZETA",
       "sector_etf": "XLK",
       "sub_sector_etf": "IGV",
       "quality": "Acceptable",
-      "r_squared": 0.4538,
+      "r_squared": 0.6991,
       "betas": {
-        "mkt": 1.317,
-        "sec": -1.208,
-        "sub": -0.044
+        "mkt": 1.868,
+        "sec": 0.916,
+        "sub": 0.611
       },
       "contributions_10d": {
-        "mkt": 1.834,
-        "sec": -1.975,
-        "sub": 0.496,
-        "resid": 7.514
+        "mkt": -3.333,
+        "sec": 1.012,
+        "sub": 2.084,
+        "resid": 7.356
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.264,
+        "purple_positive_count": 7,
+        "purple_dominance": 0.3355,
         "has_tailwind": true,
-        "cyan_share": 0.1863
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "PRME",
-      "sector_etf": "XLV",
-      "sub_sector_etf": "XBI",
-      "quality": "Acceptable",
-      "r_squared": 0.4114,
-      "betas": {
-        "mkt": 1.354,
-        "sec": 1.141,
-        "sub": 2.106
-      },
-      "contributions_10d": {
-        "mkt": 0.468,
-        "sec": -0.293,
-        "sub": 5.659,
-        "resid": 5.527
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.2412,
-        "has_tailwind": true,
-        "cyan_share": 0.0401
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "RKT",
-      "sector_etf": "XLRE",
-      "sub_sector_etf": "XLRE",
-      "quality": "Acceptable",
-      "r_squared": 0.4513,
-      "betas": {
-        "mkt": 1.721,
-        "sec": 2.529,
-        "sub": 0.0
-      },
-      "contributions_10d": {
-        "mkt": 1.479,
-        "sec": 1.726,
-        "sub": 0.0,
-        "resid": 5.305
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.3562,
-        "has_tailwind": true,
-        "cyan_share": 0.1738
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "BBIO",
-      "sector_etf": "XLV",
-      "sub_sector_etf": "XBI",
-      "quality": "Acceptable",
-      "r_squared": 0.5328,
-      "betas": {
-        "mkt": 1.099,
-        "sec": 1.296,
-        "sub": 0.655
-      },
-      "contributions_10d": {
-        "mkt": 0.603,
-        "sec": -0.467,
-        "sub": 1.461,
-        "resid": 3.241
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.4866,
-        "has_tailwind": true,
-        "cyan_share": 0.1137
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -292,23 +167,173 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "ITA",
       "quality": "Acceptable",
-      "r_squared": 0.6635,
+      "r_squared": 0.6363,
       "betas": {
-        "mkt": 1.982,
-        "sec": 2.502,
-        "sub": 2.323
+        "mkt": 1.83,
+        "sec": 2.104,
+        "sub": 2.915
       },
       "contributions_10d": {
-        "mkt": 1.681,
-        "sec": 8.611,
-        "sub": 9.623,
-        "resid": 2.438
+        "mkt": -3.098,
+        "sec": 4.811,
+        "sub": 13.704,
+        "resid": 7.259
       },
       "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.4067,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.3469,
         "has_tailwind": true,
-        "cyan_share": 0.0752
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "DIS",
+      "sector_etf": "XLY",
+      "sub_sector_etf": "XLY",
+      "quality": "Acceptable",
+      "r_squared": 0.5588,
+      "betas": {
+        "mkt": 0.581,
+        "sec": 0.83,
+        "sub": 0.0
+      },
+      "contributions_10d": {
+        "mkt": -1.127,
+        "sec": -0.656,
+        "sub": 0.0,
+        "resid": 7.127
+      },
+      "criteria": {
+        "purple_positive_count": 9,
+        "purple_dominance": 0.4905,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "AVGO",
+      "sector_etf": "XLK",
+      "sub_sector_etf": "SOXX",
+      "quality": "Acceptable",
+      "r_squared": 0.6802,
+      "betas": {
+        "mkt": 0.514,
+        "sec": 0.574,
+        "sub": 0.902
+      },
+      "contributions_10d": {
+        "mkt": -0.903,
+        "sec": 0.424,
+        "sub": 2.113,
+        "resid": 6.03
+      },
+      "criteria": {
+        "purple_positive_count": 7,
+        "purple_dominance": 0.4045,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "SPOT",
+      "sector_etf": "XLK",
+      "sub_sector_etf": "IGV",
+      "quality": "Acceptable",
+      "r_squared": 0.52,
+      "betas": {
+        "mkt": 1.313,
+        "sec": -1.195,
+        "sub": -0.067
+      },
+      "contributions_10d": {
+        "mkt": -1.568,
+        "sec": -1.218,
+        "sub": 0.244,
+        "resid": 5.68
+      },
+      "criteria": {
+        "purple_positive_count": 6,
+        "purple_dominance": 0.2398,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "NOVT",
+      "sector_etf": "XLI",
+      "sub_sector_etf": "ROBO",
+      "quality": "Acceptable",
+      "r_squared": 0.5799,
+      "betas": {
+        "mkt": 1.148,
+        "sec": 2.24,
+        "sub": 1.381
+      },
+      "contributions_10d": {
+        "mkt": -2.517,
+        "sec": 4.093,
+        "sub": 2.675,
+        "resid": 5.475
+      },
+      "criteria": {
+        "purple_positive_count": 6,
+        "purple_dominance": 0.31,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "TEM",
+      "sector_etf": "XLV",
+      "sub_sector_etf": "XBI",
+      "quality": "Acceptable",
+      "r_squared": 0.4986,
+      "betas": {
+        "mkt": 2.079,
+        "sec": -0.243,
+        "sub": 0.013
+      },
+      "contributions_10d": {
+        "mkt": -4.344,
+        "sec": 0.244,
+        "sub": 0.631,
+        "resid": 4.361
+      },
+      "criteria": {
+        "purple_positive_count": 6,
+        "purple_dominance": 0.4852,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "AMZN",
+      "sector_etf": "XLY",
+      "sub_sector_etf": "IBUY",
+      "quality": "Acceptable",
+      "r_squared": 0.5986,
+      "betas": {
+        "mkt": 1.09,
+        "sec": 0.88,
+        "sub": -0.319
+      },
+      "contributions_10d": {
+        "mkt": -1.955,
+        "sec": -0.667,
+        "sub": 1.383,
+        "resid": 3.636
+      },
+      "criteria": {
+        "purple_positive_count": 6,
+        "purple_dominance": 0.4785,
+        "has_tailwind": true,
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -317,23 +342,173 @@
       "sector_etf": "XLV",
       "sub_sector_etf": "XBI",
       "quality": "Acceptable",
-      "r_squared": 0.6573,
+      "r_squared": 0.6679,
       "betas": {
-        "mkt": 1.296,
-        "sec": 0.629,
-        "sub": 1.53
+        "mkt": 1.397,
+        "sec": 0.653,
+        "sub": 1.451
       },
       "contributions_10d": {
-        "mkt": 0.321,
-        "sec": 2.4,
-        "sub": 3.617,
-        "resid": 1.733
+        "mkt": -3.477,
+        "sec": 2.813,
+        "sub": 2.679,
+        "resid": 3.396
       },
       "criteria": {
         "purple_positive_count": 6,
         "purple_dominance": 0.4057,
         "has_tailwind": true,
-        "cyan_share": 0.0398
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "SNOW",
+      "sector_etf": "XLK",
+      "sub_sector_etf": "IGV",
+      "quality": "Acceptable",
+      "r_squared": 0.649,
+      "betas": {
+        "mkt": 1.407,
+        "sec": 1.092,
+        "sub": 0.94
+      },
+      "contributions_10d": {
+        "mkt": -3.494,
+        "sec": 2.747,
+        "sub": 3.102,
+        "resid": 2.672
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.578,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "PRME",
+      "sector_etf": "XLV",
+      "sub_sector_etf": "XBI",
+      "quality": "Acceptable",
+      "r_squared": 0.49,
+      "betas": {
+        "mkt": 1.62,
+        "sec": 1.163,
+        "sub": 1.778
+      },
+      "contributions_10d": {
+        "mkt": -3.863,
+        "sec": 0.826,
+        "sub": 4.292,
+        "resid": 2.518
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.3267,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "UPS",
+      "sector_etf": "XLI",
+      "sub_sector_etf": "XLI",
+      "quality": "Acceptable",
+      "r_squared": 0.4126,
+      "betas": {
+        "mkt": 0.719,
+        "sec": 0.243,
+        "sub": 0.0
+      },
+      "contributions_10d": {
+        "mkt": -1.492,
+        "sec": -0.63,
+        "sub": 0.0,
+        "resid": 0.268
+      },
+      "criteria": {
+        "purple_positive_count": 6,
+        "purple_dominance": 0.3585,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "BBIO",
+      "sector_etf": "XLV",
+      "sub_sector_etf": "XBI",
+      "quality": "Acceptable",
+      "r_squared": 0.534,
+      "betas": {
+        "mkt": 1.055,
+        "sec": 1.277,
+        "sub": 0.666
+      },
+      "contributions_10d": {
+        "mkt": -2.212,
+        "sec": 0.642,
+        "sub": 1.061,
+        "resid": -0.196
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.5114,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "RKT",
+      "sector_etf": "XLRE",
+      "sub_sector_etf": "XLRE",
+      "quality": "Acceptable",
+      "r_squared": 0.4603,
+      "betas": {
+        "mkt": 1.799,
+        "sec": 2.569,
+        "sub": 0.0
+      },
+      "contributions_10d": {
+        "mkt": -3.306,
+        "sec": 1.524,
+        "sub": 0.0,
+        "resid": -0.706
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.5474,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": []
+    },
+    {
+      "ticker": "ISRG",
+      "sector_etf": "XLV",
+      "sub_sector_etf": "ROBO",
+      "quality": "Acceptable",
+      "r_squared": 0.6932,
+      "betas": {
+        "mkt": 1.981,
+        "sec": 0.415,
+        "sub": -0.648
+      },
+      "contributions_10d": {
+        "mkt": -3.261,
+        "sec": 0.939,
+        "sub": -4.153,
+        "resid": -1.018
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.3783,
+        "has_tailwind": true,
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -342,73 +517,23 @@
       "sector_etf": "XLY",
       "sub_sector_etf": "XLY",
       "quality": "Acceptable",
-      "r_squared": 0.4218,
+      "r_squared": 0.4349,
       "betas": {
-        "mkt": 0.929,
-        "sec": 1.323,
+        "mkt": 0.974,
+        "sec": 1.293,
         "sub": 0.0
       },
       "contributions_10d": {
-        "mkt": 0.632,
-        "sec": -2.286,
+        "mkt": -1.961,
+        "sec": -1.256,
         "sub": 0.0,
-        "resid": 1.611
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.3334,
-        "has_tailwind": true,
-        "cyan_share": 0.2817
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "COIN",
-      "sector_etf": "XLF",
-      "sub_sector_etf": "WGMI",
-      "quality": "Acceptable",
-      "r_squared": 0.5145,
-      "betas": {
-        "mkt": 1.647,
-        "sec": 2.623,
-        "sub": 0.514
-      },
-      "contributions_10d": {
-        "mkt": 1.437,
-        "sec": -0.778,
-        "sub": 5.291,
-        "resid": 0.509
+        "resid": -2.663
       },
       "criteria": {
         "purple_positive_count": 5,
-        "purple_dominance": 0.5383,
+        "purple_dominance": 0.4448,
         "has_tailwind": true,
-        "cyan_share": 0.1986
-      },
-      "failed_rules": []
-    },
-    {
-      "ticker": "TEL",
-      "sector_etf": "XLE",
-      "sub_sector_etf": "TAN",
-      "quality": "Acceptable",
-      "r_squared": 0.6829,
-      "betas": {
-        "mkt": 1.166,
-        "sec": -0.024,
-        "sub": 0.105
-      },
-      "contributions_10d": {
-        "mkt": 1.254,
-        "sec": -0.056,
-        "sub": 0.723,
-        "resid": -1.078
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.5084,
-        "has_tailwind": true,
-        "cyan_share": 0.6343
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -417,23 +542,23 @@
       "sector_etf": "FXI",
       "sub_sector_etf": "KWEB",
       "quality": "Acceptable",
-      "r_squared": 0.6624,
+      "r_squared": 0.6861,
       "betas": {
-        "mkt": 1.588,
-        "sec": 0.711,
-        "sub": 0.599
+        "mkt": 1.591,
+        "sec": 0.717,
+        "sub": 0.614
       },
       "contributions_10d": {
-        "mkt": 1.229,
-        "sec": -0.784,
-        "sub": 2.404,
-        "resid": -1.715
+        "mkt": -2.931,
+        "sec": 0.513,
+        "sub": 2.357,
+        "resid": -2.721
       },
       "criteria": {
-        "purple_positive_count": 7,
-        "purple_dominance": 0.5332,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.5432,
         "has_tailwind": true,
-        "cyan_share": 0.3383
+        "cyan_share": 0.0
       },
       "failed_rules": []
     },
@@ -442,17 +567,17 @@
       "sector_etf": "XLE",
       "sub_sector_etf": "TAN",
       "quality": "Acceptable",
-      "r_squared": 0.4794,
+      "r_squared": 0.4892,
       "betas": {
-        "mkt": -0.135,
-        "sec": 1.449,
-        "sub": 1.442
+        "mkt": -0.134,
+        "sec": 1.518,
+        "sub": 1.494
       },
       "contributions_10d": {
-        "mkt": -0.379,
-        "sec": 4.3,
-        "sub": 8.303,
-        "resid": -4.221
+        "mkt": -0.009,
+        "sec": 4.672,
+        "sub": 2.519,
+        "resid": -3.616
       },
       "criteria": {
         "purple_positive_count": 5,
@@ -469,53 +594,26 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "SOXX",
       "quality": "",
-      "r_squared": 0.8021,
+      "r_squared": 0.8041,
       "betas": {
-        "mkt": 1.149,
-        "sec": 1.057,
-        "sub": 1.329
+        "mkt": 1.218,
+        "sec": 1.032,
+        "sub": 1.313
       },
       "contributions_10d": {
-        "mkt": 1.066,
-        "sec": 1.727,
-        "sub": 4.051,
-        "resid": 0.23
+        "mkt": -2.166,
+        "sec": 1.147,
+        "sub": 2.509,
+        "resid": 0.394
       },
       "criteria": {
         "purple_positive_count": 5,
         "purple_dominance": 0.4182,
         "has_tailwind": true,
-        "cyan_share": 0.1507
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "sector_etf": "XLY",
-      "sub_sector_etf": "IBUY",
-      "quality": "",
-      "r_squared": 0.5831,
-      "betas": {
-        "mkt": 1.064,
-        "sec": 0.877,
-        "sub": -0.345
-      },
-      "contributions_10d": {
-        "mkt": 0.941,
-        "sec": -1.362,
-        "sub": -0.304,
-        "resid": 2.981
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.4785,
-        "has_tailwind": false,
-        "cyan_share": 0.24
-      },
-      "failed_rules": [
-        "sector_tailwind"
       ]
     },
     {
@@ -523,107 +621,53 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "ITA",
       "quality": "",
-      "r_squared": 0.4948,
+      "r_squared": 0.4931,
       "betas": {
-        "mkt": 2.649,
-        "sec": 3.074,
-        "sub": 4.209
+        "mkt": 2.557,
+        "sec": 2.783,
+        "sub": 4.641
       },
       "contributions_10d": {
-        "mkt": 1.881,
-        "sec": 7.598,
-        "sub": 10.702,
-        "resid": 30.102
+        "mkt": -4.955,
+        "sec": 3.278,
+        "sub": 17.423,
+        "resid": 32.183
       },
       "criteria": {
         "purple_positive_count": 6,
-        "purple_dominance": 0.7827,
+        "purple_dominance": 0.7372,
         "has_tailwind": true,
-        "cyan_share": 0.0374
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "purple_spike"
       ]
     },
     {
-      "ticker": "AVGO",
-      "sector_etf": "XLK",
-      "sub_sector_etf": "SOXX",
+      "ticker": "COIN",
+      "sector_etf": "XLF",
+      "sub_sector_etf": "WGMI",
       "quality": "",
-      "r_squared": 0.7188,
+      "r_squared": 0.5284,
       "betas": {
-        "mkt": 0.813,
-        "sec": 0.441,
-        "sub": 0.874
+        "mkt": 1.616,
+        "sec": 2.672,
+        "sub": 0.529
       },
       "contributions_10d": {
-        "mkt": 0.406,
-        "sec": 0.945,
-        "sub": 3.247,
-        "resid": 1.004
+        "mkt": -2.809,
+        "sec": -2.473,
+        "sub": 4.042,
+        "resid": 0.028
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.4207,
+        "purple_positive_count": 4,
+        "purple_dominance": 0.539,
         "has_tailwind": true,
-        "cyan_share": 0.0725
+        "cyan_share": 0.0
       },
       "failed_rules": [
-        "r_squared"
-      ]
-    },
-    {
-      "ticker": "BABA",
-      "sector_etf": "FXI",
-      "sub_sector_etf": "KWEB",
-      "quality": "",
-      "r_squared": 0.8476,
-      "betas": {
-        "mkt": 1.066,
-        "sec": 0.972,
-        "sub": 1.624
-      },
-      "contributions_10d": {
-        "mkt": 0.993,
-        "sec": -1.34,
-        "sub": 6.108,
-        "resid": -2.49
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.5628,
-        "has_tailwind": true,
-        "cyan_share": 0.1399
-      },
-      "failed_rules": [
-        "r_squared"
-      ]
-    },
-    {
-      "ticker": "CCJ",
-      "sector_etf": "XLE",
-      "sub_sector_etf": "URA",
-      "quality": "",
-      "r_squared": 0.9072,
-      "betas": {
-        "mkt": 1.091,
-        "sec": 1.191,
-        "sub": 1.016
-      },
-      "contributions_10d": {
-        "mkt": 0.913,
-        "sec": 3.611,
-        "sub": 5.142,
-        "resid": 0.585
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.5604,
-        "has_tailwind": true,
-        "cyan_share": 0.0891
-      },
-      "failed_rules": [
-        "r_squared"
+        "purple_sustained"
       ]
     },
     {
@@ -631,23 +675,23 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "IGV",
       "quality": "",
-      "r_squared": 0.8447,
+      "r_squared": 0.8541,
       "betas": {
-        "mkt": 1.613,
-        "sec": 2.119,
-        "sub": -0.14
+        "mkt": 1.551,
+        "sec": 2.155,
+        "sub": -0.174
       },
       "contributions_10d": {
-        "mkt": 0.749,
-        "sec": 4.127,
-        "sub": -1.259,
-        "resid": 5.918
+        "mkt": -3.355,
+        "sec": 2.859,
+        "sub": -1.359,
+        "resid": 8.448
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.3218,
+        "purple_positive_count": 7,
+        "purple_dominance": 0.2972,
         "has_tailwind": true,
-        "cyan_share": 0.0694
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -658,26 +702,53 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "IGV",
       "quality": "",
-      "r_squared": 0.4474,
+      "r_squared": 0.4796,
       "betas": {
-        "mkt": 1.324,
-        "sec": 0.958,
-        "sub": 1.833
+        "mkt": 1.412,
+        "sec": 0.913,
+        "sub": 1.868
       },
       "contributions_10d": {
-        "mkt": 0.159,
-        "sec": 1.737,
-        "sub": 5.304,
-        "resid": 10.892
+        "mkt": -3.684,
+        "sec": 1.133,
+        "sub": 5.939,
+        "resid": 8.965
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.6157,
+        "purple_positive_count": 5,
+        "purple_dominance": 0.6365,
         "has_tailwind": true,
-        "cyan_share": 0.0088
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "purple_spike"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "sector_etf": "XLF",
+      "sub_sector_etf": "IPAY",
+      "quality": "",
+      "r_squared": 0.7288,
+      "betas": {
+        "mkt": 2.108,
+        "sec": -0.44,
+        "sub": 0.046
+      },
+      "contributions_10d": {
+        "mkt": -3.778,
+        "sec": 0.482,
+        "sub": 0.118,
+        "resid": 9.254
+      },
+      "criteria": {
+        "purple_positive_count": 5,
+        "purple_dominance": 0.4225,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": [
+        "r_squared"
       ]
     },
     {
@@ -685,107 +756,26 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "ITA",
       "quality": "",
-      "r_squared": 0.7649,
+      "r_squared": 0.7318,
       "betas": {
-        "mkt": 1.977,
-        "sec": 2.611,
-        "sub": 2.505
+        "mkt": 1.819,
+        "sec": 2.219,
+        "sub": 3.088
       },
       "contributions_10d": {
-        "mkt": 1.67,
-        "sec": 8.978,
-        "sub": 7.517,
-        "resid": -2.541
+        "mkt": -3.1,
+        "sec": 4.413,
+        "sub": 11.964,
+        "resid": 0.241
       },
       "criteria": {
         "purple_positive_count": 5,
-        "purple_dominance": 0.5155,
+        "purple_dominance": 0.3467,
         "has_tailwind": true,
-        "cyan_share": 0.0919
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
-      ]
-    },
-    {
-      "ticker": "LMND",
-      "sector_etf": "XLF",
-      "sub_sector_etf": "IPAY",
-      "quality": "",
-      "r_squared": 0.5804,
-      "betas": {
-        "mkt": 2.546,
-        "sec": 1.507,
-        "sub": -1.231
-      },
-      "contributions_10d": {
-        "mkt": 2.334,
-        "sec": -1.234,
-        "sub": 0.357,
-        "resid": 2.499
-      },
-      "criteria": {
-        "purple_positive_count": 4,
-        "purple_dominance": 0.4643,
-        "has_tailwind": true,
-        "cyan_share": 0.4498
-      },
-      "failed_rules": [
-        "purple_sustained"
-      ]
-    },
-    {
-      "ticker": "LUNR",
-      "sector_etf": "XLI",
-      "sub_sector_etf": "UFO",
-      "quality": "",
-      "r_squared": 0.7881,
-      "betas": {
-        "mkt": 1.998,
-        "sec": 0.999,
-        "sub": 3.152
-      },
-      "contributions_10d": {
-        "mkt": 1.826,
-        "sec": 2.454,
-        "sub": 11.252,
-        "resid": -0.316
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.4812,
-        "has_tailwind": true,
-        "cyan_share": 0.1176
-      },
-      "failed_rules": [
-        "r_squared"
-      ]
-    },
-    {
-      "ticker": "META",
-      "sector_etf": "XLK",
-      "sub_sector_etf": "IGV",
-      "quality": "",
-      "r_squared": 0.5697,
-      "betas": {
-        "mkt": 1.469,
-        "sec": -0.423,
-        "sub": -0.134
-      },
-      "contributions_10d": {
-        "mkt": 0.675,
-        "sec": -0.179,
-        "sub": -0.827,
-        "resid": 10.502
-      },
-      "criteria": {
-        "purple_positive_count": 8,
-        "purple_dominance": 0.3241,
-        "has_tailwind": false,
-        "cyan_share": 0.0604
-      },
-      "failed_rules": [
-        "sector_tailwind"
       ]
     },
     {
@@ -793,23 +783,23 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "SOXX",
       "quality": "",
-      "r_squared": 0.8647,
+      "r_squared": 0.8648,
       "betas": {
-        "mkt": 0.984,
-        "sec": 2.135,
-        "sub": 0.872
+        "mkt": 0.935,
+        "sec": 2.165,
+        "sub": 0.863
       },
       "contributions_10d": {
-        "mkt": 0.7,
-        "sec": 3.428,
-        "sub": 4.237,
-        "resid": 8.249
+        "mkt": -1.78,
+        "sec": 1.94,
+        "sub": 3.159,
+        "resid": 8.122
       },
       "criteria": {
         "purple_positive_count": 6,
-        "purple_dominance": 0.3212,
+        "purple_dominance": 0.3249,
         "has_tailwind": true,
-        "cyan_share": 0.0421
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -820,23 +810,23 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "SOXX",
       "quality": "",
-      "r_squared": 0.8961,
+      "r_squared": 0.8964,
       "betas": {
-        "mkt": 1.126,
-        "sec": 1.278,
-        "sub": 1.5
+        "mkt": 1.019,
+        "sec": 1.345,
+        "sub": 1.48
       },
       "contributions_10d": {
-        "mkt": 0.916,
-        "sec": 2.757,
-        "sub": 3.914,
-        "resid": 10.292
+        "mkt": -1.722,
+        "sec": 2.091,
+        "sub": 2.313,
+        "resid": 15.762
       },
       "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.3581,
+        "purple_positive_count": 7,
+        "purple_dominance": 0.3209,
         "has_tailwind": true,
-        "cyan_share": 0.0512
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -847,23 +837,23 @@
       "sector_etf": "XLY",
       "sub_sector_etf": "XLY",
       "quality": "",
-      "r_squared": 0.398,
+      "r_squared": 0.3723,
       "betas": {
-        "mkt": 0.712,
-        "sec": 0.375,
+        "mkt": 0.663,
+        "sec": 0.38,
         "sub": 0.0
       },
       "contributions_10d": {
-        "mkt": 0.342,
-        "sec": -0.478,
+        "mkt": -1.438,
+        "sec": -0.207,
         "sub": 0.0,
-        "resid": 2.062
+        "resid": 2.738
       },
       "criteria": {
         "purple_positive_count": 6,
-        "purple_dominance": 0.3677,
+        "purple_dominance": 0.3379,
         "has_tailwind": true,
-        "cyan_share": 0.1423
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -874,23 +864,23 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "ITA",
       "quality": "",
-      "r_squared": 0.5726,
+      "r_squared": 0.5282,
       "betas": {
-        "mkt": 3.006,
-        "sec": 2.188,
-        "sub": 1.599
+        "mkt": 2.723,
+        "sec": 1.6,
+        "sub": 2.476
       },
       "contributions_10d": {
-        "mkt": 2.63,
-        "sec": 5.059,
-        "sub": 3.62,
-        "resid": -4.887
+        "mkt": -4.485,
+        "sec": 2.445,
+        "sub": 7.241,
+        "resid": 0.721
       },
       "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 1.1534,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.6219,
         "has_tailwind": true,
-        "cyan_share": 0.2326
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "purple_spike"
@@ -901,53 +891,26 @@
       "sector_etf": "XLV",
       "sub_sector_etf": "XLV",
       "quality": "",
-      "r_squared": 0.4065,
+      "r_squared": 0.4269,
       "betas": {
-        "mkt": 2.1,
-        "sec": 1.488,
+        "mkt": 2.048,
+        "sec": 1.448,
         "sub": 0.0
       },
       "contributions_10d": {
-        "mkt": 2.023,
-        "sec": -1.809,
+        "mkt": -3.374,
+        "sec": -0.48,
         "sub": 0.0,
-        "resid": -3.925
+        "resid": -8.168
       },
       "criteria": {
         "purple_positive_count": 5,
-        "purple_dominance": 0.4838,
+        "purple_dominance": 0.7713,
         "has_tailwind": true,
-        "cyan_share": 1.0
+        "cyan_share": 0.0
       },
       "failed_rules": [
-        "cyan_dominated"
-      ]
-    },
-    {
-      "ticker": "OUST",
-      "sector_etf": "XLI",
-      "sub_sector_etf": "ROBO",
-      "quality": "",
-      "r_squared": 0.685,
-      "betas": {
-        "mkt": 2.755,
-        "sec": -0.005,
-        "sub": 1.518
-      },
-      "contributions_10d": {
-        "mkt": 1.458,
-        "sec": -2.207,
-        "sub": -0.542,
-        "resid": 20.409
-      },
-      "criteria": {
-        "purple_positive_count": 7,
-        "purple_dominance": 0.3467,
-        "has_tailwind": false,
-        "cyan_share": 0.0667
-      },
-      "failed_rules": [
-        "sector_tailwind"
+        "purple_spike"
       ]
     },
     {
@@ -955,50 +918,23 @@
       "sector_etf": "XLK",
       "sub_sector_etf": "IGV",
       "quality": "",
-      "r_squared": 0.7629,
+      "r_squared": 0.7773,
       "betas": {
-        "mkt": 1.516,
-        "sec": 0.837,
-        "sub": 0.165
+        "mkt": 1.462,
+        "sec": 0.867,
+        "sub": 0.139
       },
       "contributions_10d": {
-        "mkt": 1.027,
-        "sec": 2.25,
-        "sub": 1.048,
-        "resid": 11.844
+        "mkt": -2.847,
+        "sec": 1.884,
+        "sub": 0.898,
+        "resid": 10.737
       },
       "criteria": {
         "purple_positive_count": 8,
-        "purple_dominance": 0.2666,
+        "purple_dominance": 0.2841,
         "has_tailwind": true,
-        "cyan_share": 0.0635
-      },
-      "failed_rules": [
-        "r_squared"
-      ]
-    },
-    {
-      "ticker": "PYPL",
-      "sector_etf": "XLF",
-      "sub_sector_etf": "IPAY",
-      "quality": "",
-      "r_squared": 0.7234,
-      "betas": {
-        "mkt": 1.158,
-        "sec": 0.875,
-        "sub": 0.698
-      },
-      "contributions_10d": {
-        "mkt": 0.964,
-        "sec": -0.56,
-        "sub": 0.714,
-        "resid": 0.36
-      },
-      "criteria": {
-        "purple_positive_count": 6,
-        "purple_dominance": 0.3954,
-        "has_tailwind": true,
-        "cyan_share": 0.4728
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -1009,23 +945,23 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "UFO",
       "quality": "",
-      "r_squared": 0.932,
+      "r_squared": 0.9313,
       "betas": {
-        "mkt": 2.747,
-        "sec": 1.492,
-        "sub": 2.597
+        "mkt": 2.675,
+        "sec": 1.43,
+        "sub": 2.669
       },
       "contributions_10d": {
-        "mkt": 2.282,
-        "sec": 3.989,
-        "sub": 9.714,
-        "resid": 0.532
+        "mkt": -4.797,
+        "sec": 1.739,
+        "sub": 16.384,
+        "resid": 1.619
       },
       "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.4245,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.3843,
         "has_tailwind": true,
-        "cyan_share": 0.1381
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -1036,77 +972,50 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "UFO",
       "quality": "",
-      "r_squared": 0.9061,
+      "r_squared": 0.9028,
       "betas": {
-        "mkt": 1.896,
-        "sec": 1.15,
-        "sub": 2.678
+        "mkt": 2.047,
+        "sec": 1.283,
+        "sub": 2.528
       },
       "contributions_10d": {
-        "mkt": 1.486,
-        "sec": 3.546,
-        "sub": 9.997,
-        "resid": 9.559
+        "mkt": -4.005,
+        "sec": 1.721,
+        "sub": 16.34,
+        "resid": 5.876
       },
       "criteria": {
-        "purple_positive_count": 9,
-        "purple_dominance": 0.4454,
+        "purple_positive_count": 8,
+        "purple_dominance": 0.5623,
         "has_tailwind": true,
-        "cyan_share": 0.0604
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
       ]
     },
     {
-      "ticker": "SNOW",
-      "sector_etf": "XLK",
-      "sub_sector_etf": "IGV",
+      "ticker": "ROK",
+      "sector_etf": "XLI",
+      "sub_sector_etf": "ROBO",
       "quality": "",
-      "r_squared": 0.638,
+      "r_squared": 0.7808,
       "betas": {
-        "mkt": 1.433,
-        "sec": 1.082,
-        "sub": 0.944
+        "mkt": 1.422,
+        "sec": 1.31,
+        "sub": 0.522
       },
       "contributions_10d": {
-        "mkt": 0.344,
-        "sec": 3.117,
-        "sub": 2.937,
-        "resid": 1.784
+        "mkt": -2.31,
+        "sec": 2.216,
+        "sub": 0.586,
+        "resid": -0.396
       },
       "criteria": {
-        "purple_positive_count": 4,
-        "purple_dominance": 0.5975,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.4831,
         "has_tailwind": true,
-        "cyan_share": 0.042
-      },
-      "failed_rules": [
-        "purple_sustained"
-      ]
-    },
-    {
-      "ticker": "SOFI",
-      "sector_etf": "XLF",
-      "sub_sector_etf": "IPAY",
-      "quality": "",
-      "r_squared": 0.7516,
-      "betas": {
-        "mkt": 1.951,
-        "sec": 0.57,
-        "sub": 0.161
-      },
-      "contributions_10d": {
-        "mkt": 1.676,
-        "sec": -0.431,
-        "sub": 0.838,
-        "resid": 1.777
-      },
-      "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 0.3302,
-        "has_tailwind": true,
-        "cyan_share": 0.3906
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -1117,26 +1026,53 @@
       "sector_etf": "XLI",
       "sub_sector_etf": "ROBO",
       "quality": "",
-      "r_squared": 0.7826,
+      "r_squared": 0.807,
       "betas": {
-        "mkt": 2.239,
-        "sec": 2.888,
-        "sub": 1.655
+        "mkt": 1.971,
+        "sec": 2.935,
+        "sub": 2.021
       },
       "contributions_10d": {
-        "mkt": 1.588,
-        "sec": 10.005,
-        "sub": -0.315,
-        "resid": -3.112
+        "mkt": -3.67,
+        "sec": 4.874,
+        "sub": 3.065,
+        "resid": -3.132
       },
       "criteria": {
         "purple_positive_count": 6,
-        "purple_dominance": 0.5887,
+        "purple_dominance": 0.5907,
         "has_tailwind": true,
-        "cyan_share": 0.137
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "sector_etf": "XLY",
+      "sub_sector_etf": "XLY",
+      "quality": "",
+      "r_squared": 0.4559,
+      "betas": {
+        "mkt": 0.672,
+        "sec": 1.281,
+        "sub": 0.0
+      },
+      "contributions_10d": {
+        "mkt": -1.416,
+        "sec": -0.912,
+        "sub": 0.0,
+        "resid": -1.784
+      },
+      "criteria": {
+        "purple_positive_count": 4,
+        "purple_dominance": 0.4674,
+        "has_tailwind": true,
+        "cyan_share": 0.0
+      },
+      "failed_rules": [
+        "purple_sustained"
       ]
     },
     {
@@ -1144,53 +1080,26 @@
       "sector_etf": "XLY",
       "sub_sector_etf": "BOTZ",
       "quality": "",
-      "r_squared": 0.6612,
+      "r_squared": 0.6287,
       "betas": {
-        "mkt": 1.801,
-        "sec": 0.932,
-        "sub": 0.572
+        "mkt": 1.512,
+        "sec": 1.256,
+        "sub": 0.851
       },
       "contributions_10d": {
-        "mkt": 1.765,
-        "sec": -2.022,
-        "sub": 2.027,
-        "resid": -10.536
+        "mkt": -2.12,
+        "sec": -0.871,
+        "sub": 0.689,
+        "resid": -5.614
       },
       "criteria": {
-        "purple_positive_count": 5,
-        "purple_dominance": 1.6634,
+        "purple_positive_count": 6,
+        "purple_dominance": 0.8408,
         "has_tailwind": true,
-        "cyan_share": 0.4654
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "purple_spike"
-      ]
-    },
-    {
-      "ticker": "UPS",
-      "sector_etf": "XLI",
-      "sub_sector_etf": "XLI",
-      "quality": "",
-      "r_squared": 0.3458,
-      "betas": {
-        "mkt": 0.635,
-        "sec": 0.136,
-        "sub": 0.0
-      },
-      "contributions_10d": {
-        "mkt": 0.437,
-        "sec": -0.607,
-        "sub": 0.0,
-        "resid": 2.909
-      },
-      "criteria": {
-        "purple_positive_count": 7,
-        "purple_dominance": 0.313,
-        "has_tailwind": true,
-        "cyan_share": 0.1306
-      },
-      "failed_rules": [
-        "r_squared"
       ]
     },
     {
@@ -1198,23 +1107,23 @@
       "sector_etf": "XLE",
       "sub_sector_etf": "URA",
       "quality": "",
-      "r_squared": 0.8668,
+      "r_squared": 0.8713,
       "betas": {
-        "mkt": 2.065,
-        "sec": 1.723,
-        "sub": 1.163
+        "mkt": 2.034,
+        "sec": 1.72,
+        "sub": 1.168
       },
       "contributions_10d": {
-        "mkt": 1.067,
-        "sec": 4.866,
-        "sub": 6.526,
-        "resid": -1.26
+        "mkt": -4.454,
+        "sec": 5.544,
+        "sub": 2.671,
+        "resid": -1.706
       },
       "criteria": {
         "purple_positive_count": 5,
-        "purple_dominance": 0.5434,
+        "purple_dominance": 0.5767,
         "has_tailwind": true,
-        "cyan_share": 0.0856
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "r_squared"
@@ -1225,80 +1134,26 @@
       "sector_etf": "XLRE",
       "sub_sector_etf": "XLRE",
       "quality": "",
-      "r_squared": 0.6157,
+      "r_squared": 0.6175,
       "betas": {
-        "mkt": 2.861,
-        "sec": 2.611,
+        "mkt": 2.73,
+        "sec": 2.474,
         "sub": 0.0
       },
       "contributions_10d": {
-        "mkt": 2.598,
-        "sec": 2.113,
+        "mkt": -4.519,
+        "sec": 1.221,
         "sub": 0.0,
-        "resid": -0.58
+        "resid": -2.963
       },
       "criteria": {
         "purple_positive_count": 4,
-        "purple_dominance": 0.4157,
+        "purple_dominance": 0.5129,
         "has_tailwind": true,
-        "cyan_share": 0.5515
+        "cyan_share": 0.0
       },
       "failed_rules": [
         "purple_sustained"
-      ]
-    },
-    {
-      "ticker": "ZBRA",
-      "sector_etf": "XLI",
-      "sub_sector_etf": "ROBO",
-      "quality": "",
-      "r_squared": 0.4412,
-      "betas": {
-        "mkt": 0.304,
-        "sec": 0.244,
-        "sub": 0.929
-      },
-      "contributions_10d": {
-        "mkt": 0.297,
-        "sec": 0.293,
-        "sub": 0.18,
-        "resid": 2.06
-      },
-      "criteria": {
-        "purple_positive_count": 4,
-        "purple_dominance": 0.3564,
-        "has_tailwind": true,
-        "cyan_share": 0.1051
-      },
-      "failed_rules": [
-        "purple_sustained"
-      ]
-    },
-    {
-      "ticker": "ZETA",
-      "sector_etf": "XLK",
-      "sub_sector_etf": "IGV",
-      "quality": "",
-      "r_squared": 0.7125,
-      "betas": {
-        "mkt": 2.083,
-        "sec": 0.822,
-        "sub": 0.666
-      },
-      "contributions_10d": {
-        "mkt": 1.546,
-        "sec": 1.673,
-        "sub": 2.048,
-        "resid": 4.482
-      },
-      "criteria": {
-        "purple_positive_count": 7,
-        "purple_dominance": 0.4257,
-        "has_tailwind": true,
-        "cyan_share": 0.1586
-      },
-      "failed_rules": [
-        "r_squared"
       ]
     }
   ]
