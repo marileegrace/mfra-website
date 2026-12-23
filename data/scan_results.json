@@ -1,41 +1,17 @@
 {
   "meta": {
-    "scan_date": "2026-12-22",
-    "generated_at": "2026-12-22 02:40 ET",
-    "total_scanned": 86,
-    "opportunity_count": 19,
+    "scan_date": "2026-12-23",
+    "generated_at": "2026-12-23 01:24 ET",
+    "total_scanned": 85,
+    "opportunity_count": 18,
     "near_miss_count": 32,
-    "skipped_count": 1,
+    "skipped_count": 2,
     "skipped_tickers": [
+      "AVGO",
       "SKYT"
     ]
   },
   "opportunities": [
-    {
-      "ticker": "AVGO",
-      "sector_etf": "XLK",
-      "sub_sector_etf": "SOXX",
-      "quality": "Best",
-      "r_squared": 0.6219,
-      "betas": {
-        "mkt": 0.39,
-        "sec": 0.624,
-        "sub": 0.904
-      },
-      "contributions_10d": {
-        "mkt": 0.646,
-        "sec": 2.95,
-        "sub": 4.732,
-        "resid": 17.988
-      },
-      "criteria": {
-        "purple_positive_count": 8,
-        "purple_dominance": 0.2493,
-        "has_tailwind": true,
-        "cyan_share": 0.0245
-      },
-      "failed_rules": []
-    },
     {
       "ticker": "BBIO",
       "sector_etf": "XLV",
